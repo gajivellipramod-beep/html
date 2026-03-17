@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bus Ticket Booking</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+<style>
+/* Video Background */
+.video-bg {
+  position: relative;
+  height: 90vh;
+  overflow: hidden;
+}
+
+.video-bg video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  min-width: 100%;
+  min-height: 100%;
+  transform: translate(-50%, -50%);
+  object-fit: cover;
+}
+
+.video-overlay {
+  position: relative;
+  z-index: 2;
+  color: white;
+}
+
+.overlay-dark {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+
+.card img {
+  height: 200px;
+  object-fit: cover;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-dark bg-dark navbar-expand-lg sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">BusBooking</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li><a class="nav-link" href="#home">Home</a></li>
+        <li><a class="nav-link" href="#routes">Routes</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero with Video -->
+<section id="home" class="video-bg">
+  <video autoplay muted loop>
+    <source src="https://cdn.coverr.co/videos/coverr-bus-driving-on-road-5176/1080p.mp4" type="video/mp4">
+  </video>
+
+  <div class="overlay-dark"></div>
+
+  <div class="video-overlay d-flex flex-column justify-content-center align-items-center text-center h-100">
+    <h1 class="fw-bold">Book Bus Tickets Online</h1>
+    <p>Fast • Safe • Easy Travel</p>
+    <a href="#routes" class="btn btn-warning">View Routes</a>
+  </div>
+</section>
+
+<!-- Routes -->
+<section id="routes" class="mt-5">
+  <h2 class="text-center fw-bold">Available Routes (Up & Down)</h2>
+
+  <div class="container mt-4">
+    <div class="row g-4">
+
+      <!-- Route 1 -->
+      <div class="col-md-4">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957">
+          <div class="card-body text-center">
+            <h5>Hyderabad ⇄ Bangalore</h5>
+            <p>Up: 9 PM | Down: 6 AM</p>
+            <p>₹1200</p>
+            <a href="#payment" class="btn btn-success">Book</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Route 2 -->
+      <div class="col-md-4">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1509749837427-ac94a2553d0e">
+          <div class="card-body text-center">
+            <h5>Chennai ⇄ Hyderabad</h5>
+            <p>Up: 7 PM | Down: 5 AM</p>
+            <p>₹900</p>
+            <a href="#payment" class="btn btn-success">Book</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Route 3 -->
+      <div class="col-md-4">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1528150177508-7cc0c36f8b0d">
+          <div class="card-body text-center">
+            <h5>Vijayawada ⇄ Vizag</h5>
+            <p>Up: 6 PM | Down: 4 AM</p>
+            <p>₹700</p>
+            <a href="#payment" class="btn btn-success">Book</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Route 4 -->
+      <div class="col-md-4">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1494515843206-f3117d3f51b7">
+          <div class="card-body text-center">
+            <h5>Delhi ⇄ Jaipur</h5>
+            <p>Up: 10 PM | Down: 7 AM</p>
+            <p>₹1500</p>
+            <a href="#payment" class="btn btn-success">Book</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Route 5 -->
+      <div class="col-md-4">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1518684079-3c830dcef090">
+          <div class="card-body text-center">
+            <h5>Mumbai ⇄ Pune</h5>
+            <p>Up: 8 PM | Down: 6 AM</p>
+            <p>₹800</p>
+            <a href="#payment" class="btn btn-success">Book</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Payment -->
+<section id="payment" class="mt-5">
+  <h2 class="text-center fw-bold">Payment</h2>
+
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-md-6">
+        <form>
+          <input type="text" placeholder="Card Number" class="form-control mb-3">
+          <input type="text" placeholder="UPI ID" class="form-control mb-3">
+          <input type="text" placeholder="Passenger Name" class="form-control mb-3">
+          <button class="btn btn-success w-100">Pay Now</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="mt-5">
+  <h2 class="text-center fw-bold">Contact</h2>
+
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-md-6">
+        <form>
+          <input type="text" placeholder="Name" class="form-control mb-3">
+          <input type="email" placeholder="Email" class="form-control mb-3">
+          <textarea class="form-control mb-3" placeholder="Message"></textarea>
+          <button class="btn btn-dark w-100">Send</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-dark text-white text-center p-3 mt-5">
+  <p>© 2026 BusBooking</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

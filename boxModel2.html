@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f8f0;
+}
+
+/* Leaf Shape */
+.leaf {
+    width: 150px;
+    height: 80px;
+    background: green;
+    border-radius: 150px 0;
+    transform: rotate(-45deg);
+    position: relative;
+}
+
+/* Leaf vein */
+.leaf::after {
+    content: "";
+    position: absolute;
+    width: 2px;
+    height: 100%;
+    background: #0a3d0a;
+    left: 50%;
+    top: 0;
+}
+    
+</body>
+</html>
